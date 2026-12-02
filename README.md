@@ -5,6 +5,10 @@
 <h1 align="center">bili-podcast-notes</h1>
 
 <p align="center">
+  <strong>中文</strong> | <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   把 B 站长播客和深度访谈整理成带时间戳的跳读笔记与个人知识库。<br>
   发一个链接给 <strong>Antigravity</strong>（或 Claude Code），自动完成字幕获取或本地 MLX Whisper 转写、事实核查与时间戳对齐，输出本地网页版笔记、OneNote 格式与本地检索台。
 </p>
