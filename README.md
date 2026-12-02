@@ -5,8 +5,8 @@
 <h1 align="center">bili-podcast-notes</h1>
 
 <p align="center">
-  把 B站长播客、深度访谈变成详细、可跳着读的结构化笔记与个人知识库。<br>
-  发一个链接给 <strong>Antigravity</strong>（或 Claude Code），自动完成字幕获取 / 本地 MLX Whisper 转写、事实核查、时间戳对齐，并生成排版精美的网页版笔记、OneNote 版与本地 Web 控制台。
+  把 B 站长播客和深度访谈整理成带时间戳的跳读笔记与个人知识库。<br>
+  发一个链接给 <strong>Antigravity</strong>（或 Claude Code），自动完成字幕获取或本地 MLX Whisper 转写、事实核查与时间戳对齐，输出本地网页版笔记、OneNote 格式与本地检索台。
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-black?logo=apple" alt="Apple Silicon macOS">
   <img src="https://img.shields.io/badge/Whisper-MLX%20Local-orange" alt="MLX Whisper">
-  <img src="https://img.shields.io/badge/Web%20Console-Zero--Dep%20Node.js-339933?logo=nodedotjs&logoColor=white" alt="Zero-Dep Node.js">
+  <img src="https://img.shields.io/badge/Web%20Console-Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js">
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 
 一期几个小时的访谈，看不完、记不住、英文术语听不懂？把链接发给 Antigravity，它会：
 
-1. **智能取文字稿**：优先使用 UP 主上传的字幕，其次用 B 站 AI 字幕；都没有则下载音频，在你的 Mac 上用本地 **MLX Whisper** 自动识别语言并分块转写（全程离线，不上传音频）。
+1. **自动取文字稿**：优先使用 UP 主上传的字幕，其次用 B 站 AI 字幕；都没有则下载音频，在你的 Mac 上用本地 **MLX Whisper** 自动识别语言并分块转写（全程离线，不上传音频）。
 2. **通读全文写笔记**：按章节、每 1–3 分钟一个要点，详细到基本可以代替看视频。
 3. **时间戳精准对齐**：通过锚点句自动把每个要点的时间戳对准到字幕原句开头，点击直接跳回 B 站对应位置。
 4. **联网事实核查**：核实嘉宾提到的收购、人事变动、数据等事实，标注「属实 / 部分属实 / 不符 / 无法核实」并附来源。
